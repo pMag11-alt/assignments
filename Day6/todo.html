@@ -182,8 +182,7 @@
             document.getElementById("totalCount").textContent = allTasks.length;
             document.getElementById("completedCount").textContent = completedTasks.length;
         }
-
-        function addTask() {
+         function addTask() {
             const input = document.getElementById("taskInput");
             const taskText = input.value.trim();
 
@@ -208,7 +207,6 @@
             const span = document.createElement("span");
             span.className = "task-text";
             span.textContent = taskText;
-
             leftDiv.appendChild(checkbox);
             leftDiv.appendChild(span);
 
